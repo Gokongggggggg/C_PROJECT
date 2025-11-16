@@ -1,0 +1,23 @@
+W1548#Thunderous War Pike#Melee#15124#6#City
+W1694#Frostbite War Hammer#Range#32150#9#Individual
+W2368#Arcane Tempest Orb#Melee#20386#43#Group
+W2687#Meteorstorm Cannon#Melee#32750#26#Individual
+W3035#Darkfang Shiv#Melee#40962#1#City
+W3038#Cursed Tomahawk#Melee#211#48#Group
+W3207#Infernal Battleaxe#Range#25705#26#Group
+W3373#Serpent's Fang#Explosive#43766#40#City
+W3490#Bloodthirster War Axe#Explosive#20175#29#Individual
+W3578#Phoenix Longbow#Range#18141#34#City
+W4204#Spectral War Fan#Melee#11959#26#City
+W5277#Havoc's Edge Katana#Melee#7726#35#Individual
+W5902#Eldritch Voidflame#Explosive#15642#32#Individual
+W6160#Shadowbane Greatsword#Range#31455#38#Individual
+W6671#Soulpiercer Rapier#Melee#7279#35#Group
+W6854#Runic Crossbow of Annihilation#Explosive#8252#22#City
+W7123#Stormcaller's Lance#Melee#17005#46#Group
+W7206#Glacial War Mace#Explosive#41884#3#City
+W7632#Ebonflame Dirk#Melee#16361#42#City
+W8585#Whispering Deathblade#Explosive#1378#33#City
+W8717#Hellfire Crossbow#Explosive#12743#35#City
+W8764#Dagger of the Abyss#Range#35410#27#Individual
+W9437#Plaguebringer's Stiletto#Range#36999#24#Group
